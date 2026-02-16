@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+
+
+}
+
+#boton{
+    background-color: aqua;
+    border: none;
+    padding: 15px 15px;
+    border-radius: 10px;
+}
